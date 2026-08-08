@@ -1,0 +1,7 @@
+# Web UI 自动化测试框架依赖
+selenium>=4.15.0          # WebDriver 浏览器自动化（内置 Selenium Manager 自动管理驱动）
+pytest>=8.0.0             # 测试运行器 + 夹具
+pytest-xdist>=3.5.0       # 并行执行（pytest -n auto）
+allure-pytest>=2.13.0     # Allure 可视化报告
+python-dotenv>=1.0.0      # 从 .env 读取测试账号等敏感配置
+webdriver-manager>=4.0.0  # 驱动兜底管理（Selenium Manager 失效时使用）
