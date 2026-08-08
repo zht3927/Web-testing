@@ -28,7 +28,7 @@ cd api-auto-test && pip install -r requirements.txt && pytest
 cd web-ui-auto-test && pip install -r requirements.txt && pytest
 ```
 
-## 技术亮点（简历可用）
+## 技术亮点
 
 - **工程分层**：Page Object / 资源封装，UI 或接口变更只改一处。
 - **数据驱动**：`@pytest.mark.parametrize` 覆盖多组登录异常、排序维度、分页。
